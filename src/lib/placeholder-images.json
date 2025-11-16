@@ -14,27 +14,27 @@
     },
     {
       "id": "about-gallery-1",
-      "description": "Vista da área externa da pousada",
-      "imageUrl": "https://picsum.photos/seed/pousada-outside/600/400",
-      "imageHint": "pousada exterior"
+      "description": "Piscina da pousada com espreguiçadeiras.",
+      "imageUrl": "https://i.imgur.com/tZ3urPv.jpeg",
+      "imageHint": "pousada pool"
     },
     {
       "id": "about-gallery-2",
-      "description": "Detalhe da decoração da pousada",
-      "imageUrl": "https://images.unsplash.com/photo-1519398709369-2145aca1f91a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb3VzYWRhJTIwZGVjb3J8ZW58MHx8fHwxNzYzMzMwNjc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pousada decor"
+      "description": "Piscina vista de outro ângulo.",
+      "imageUrl": "https://i.imgur.com/sjDz4qJ.jpeg",
+      "imageHint": "pousada pool"
     },
     {
       "id": "about-gallery-3",
-      "description": "Praia de Boracéia ao pôr do sol",
-      "imageUrl": "https://images.unsplash.com/photo-1626951876321-3b7137628f83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWFjaCUyMHN1bnNldHxlbnwwfHx8fDE3NjMzMDMwMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "beach sunset"
+      "description": "Área de lazer com mesas de sinuca.",
+      "imageUrl": "https://i.imgur.com/JRoY6E1.jpeg",
+      "imageHint": "game room"
     },
     {
       "id": "about-gallery-4",
-      "description": "Entrada da Pousada Sonhos Meu",
-      "imageUrl": "https://images.unsplash.com/photo-1756048996859-c7df472f4b82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3VzYWRhJTIwZW50cmFuY2V8ZW58MHx8fHwxNzYzMzMwNjc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "pousada entrance"
+      "description": "Suíte com cama de casal e beliche.",
+      "imageUrl": "https://i.imgur.com/nkRLrcW.jpeg",
+      "imageHint": "pousada suite"
     },
     {
       "id": "facilities-pool",
