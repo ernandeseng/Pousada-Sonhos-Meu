@@ -71,10 +71,10 @@ export default function Tariffs() {
             <Badge variant="secondary" className="text-base mb-6 p-2">
             💰 Desconto especial para pagamento à vista!
             </Badge>
-          <Button asChild size="lg" variant="secondary" className="text-lg py-7 px-10">
+          <Button asChild size="lg" variant="secondary" className="text-base md:text-lg py-6 px-6 md:px-10">
             <Link href={WHATSAPP_LINK_BUDGET} target="_blank" rel="noopener noreferrer">
-              <MessageSquare className="mr-3 h-6 w-6" />
-              SOLICITAR ORÇAMENTO PELO WHATSAPP
+              <MessageSquare className="mr-3 h-5 w-5 md:h-6 md:w-6" />
+              SOLICITAR ORÇAMENTO
             </Link>
           </Button>
         </div>
