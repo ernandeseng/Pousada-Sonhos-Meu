@@ -11,9 +11,9 @@ import WhatsAppFAB from '@/components/whatsapp-fab';
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen bg-background">
-      <Header />
-      <main className="flex-grow pt-16 md:pt-20">
+      <main className="flex-grow">
         <Hero />
+        <Header />
         <ImportantNotice />
         <About />
         <Accommodations />

@@ -42,19 +42,19 @@ export default function Header() {
   );
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 shadow-sm backdrop-blur-sm">
+    <header className="absolute top-0 left-0 right-0 z-50 bg-transparent text-white">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:h-20 md:px-6">
         <Logo />
         
         {isMobile ? (
           <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
+              <Button variant="ghost" size="icon" className="hover:bg-white/10">
                 <Menu className="h-6 w-6" />
                 <span className="sr-only">Abrir menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[280px] bg-background">
+            <SheetContent side="right" className="w-[280px] bg-background text-foreground">
               <div className="p-6">
                 <Logo />
               </div>
@@ -71,8 +71,8 @@ export default function Header() {
           </Sheet>
         ) : (
           <div className="flex items-center gap-6">
-            <nav className="flex items-center gap-6 text-sm font-medium text-muted-foreground">
-              <NavLinkItems />
+            <nav className="flex items-center gap-6 text-sm font-medium">
+              <NavLinkItems className="hover:text-primary" />
             </nav>
             <Button asChild variant="secondary">
               <Link href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
