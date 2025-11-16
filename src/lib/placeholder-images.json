@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "logo",
+      "description": "Logo da Pousada Sonhos Meu",
+      "imageUrl": "https://i.imgur.com/Qk4TvdO.png",
+      "imageHint": "pousada logo"
+    },
+    {
+      "id": "hero-background",
+      "description": "Piscina da pousada com a edificação ao fundo",
+      "imageUrl": "https://images.unsplash.com/photo-1572333468961-e908d65ad80c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwb3VzYWRhJTIwcG9vbHxlbnwwfHx8fDE3NjMzMzA2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pousada pool"
+    },
+    {
+      "id": "about-gallery-1",
+      "description": "Vista da área externa da pousada",
+      "imageUrl": "https://picsum.photos/seed/pousada-outside/600/400",
+      "imageHint": "pousada exterior"
+    },
+    {
+      "id": "about-gallery-2",
+      "description": "Detalhe da decoração da pousada",
+      "imageUrl": "https://images.unsplash.com/photo-1519398709369-2145aca1f91a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwb3VzYWRhJTIwZGVjb3J8ZW58MHx8fHwxNzYzMzMwNjc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pousada decor"
+    },
+    {
+      "id": "about-gallery-3",
+      "description": "Praia de Boracéia ao pôr do sol",
+      "imageUrl": "https://images.unsplash.com/photo-1626951876321-3b7137628f83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiZWFjaCUyMHN1bnNldHxlbnwwfHx8fDE3NjMzMDMwMTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beach sunset"
+    },
+    {
+      "id": "about-gallery-4",
+      "description": "Entrada da Pousada Sonhos Meu",
+      "imageUrl": "https://images.unsplash.com/photo-1756048996859-c7df472f4b82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3VzYWRhJTIwZW50cmFuY2V8ZW58MHx8fHwxNzYzMzMwNjc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pousada entrance"
+    },
+    {
+      "id": "facilities-pool",
+      "description": "Piscina da pousada",
+      "imageUrl": "https://images.unsplash.com/photo-1562016600-ece13e8ba570?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzd2ltbWluZyUyMHBvb2x8ZW58MHx8fHwxNzYzMzI3ODQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "swimming pool"
+    },
+    {
+      "id": "facilities-playground",
+      "description": "Mini playground para crianças",
+      "imageUrl": "https://images.unsplash.com/photo-1534582953738-82b9f1d52eab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwbGF5Z3JvdW5kJTIwa2lkc3xlbnwwfHx8fDE3NjMzMzA2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "playground kids"
+    },
+    {
+      "id": "facilities-bbq",
+      "description": "Área de churrasqueira coletiva",
+      "imageUrl": "https://images.unsplash.com/photo-1661712963074-a1b421de9a5f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYnElMjBhcmVhfGVufDB8fHx8MTc2MzMzMDY3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bbq area"
+    },
+    {
+      "id": "facilities-billiards",
+      "description": "Mesas de bilhar para entretenimento",
+      "imageUrl": "https://images.unsplash.com/photo-1642376826232-3d2f86692bb5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiaWxsaWFyZHMlMjB0YWJsZXxlbnwwfHx8fDE3NjMzMzA2NzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "billiards table"
+    },
+    {
+      "id": "facilities-breakfast",
+      "description": "Mesa de café da manhã continental",
+      "imageUrl": "https://images.unsplash.com/photo-1763207291832-819499e261dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxicmVha2Zhc3QlMjBzcHJlYWR8ZW58MHx8fHwxNzYzMzMwNjc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "breakfast spread"
+    },
+    {
+      "id": "facilities-suite",
+      "description": "Interior de uma suíte espaçosa",
+      "imageUrl": "https://images.unsplash.com/photo-1559414059-34fe0a59e57a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxob3RlbCUyMHN1aXRlfGVufDB8fHx8MTc2MzI3MTgzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hotel suite"
+    }
+  ]
 }
