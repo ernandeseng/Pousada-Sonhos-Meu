@@ -67,11 +67,11 @@ export default function Tariffs() {
           ))}
         </Accordion>
 
-        <div className="text-center mt-12">
+        <div className="text-center mt-12 flex flex-col items-center">
             <Badge variant="secondary" className="text-base mb-6 p-2">
             💰 Desconto especial para pagamento à vista!
             </Badge>
-          <Button asChild size="lg" variant="secondary" className="text-base md:text-lg py-6 px-6 md:px-10">
+          <Button asChild size="lg" variant="secondary" className="text-base md:text-lg py-6 px-6 md:px-8">
             <Link href={WHATSAPP_LINK_BUDGET} target="_blank" rel="noopener noreferrer">
               <MessageSquare className="mr-3 h-5 w-5 md:h-6 md:w-6" />
               SOLICITAR ORÇAMENTO
