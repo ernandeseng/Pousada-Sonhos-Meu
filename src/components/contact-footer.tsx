@@ -4,21 +4,21 @@ import Link from 'next/link';
 const socialLinks = [
   {
     name: 'Instagram',
-    icon: <Instagram className="h-7 w-7 text-white" />,
+    icon: <Instagram className="h-7 w-7" />,
     href: 'https://www.instagram.com/sonhosmeupousada/',
-    hoverColor: 'hover:text-[#E4405F]', // Instagram pink
+    color: 'text-[#E4405F]', // Instagram pink
   },
   {
     name: 'Facebook',
-    icon: <Facebook className="h-7 w-7 text-white" />,
+    icon: <Facebook className="h-7 w-7" />,
     href: 'https://www.facebook.com/pousadasonhosmeu/',
-    hoverColor: 'hover:text-[#1877F2]', // Facebook blue
+    color: 'text-[#1877F2]', // Facebook blue
   },
   {
     name: 'WhatsApp',
-    icon: <MessageSquare className="h-7 w-7 text-white" />,
+    icon: <MessageSquare className="h-7 w-7" />,
     href: 'https://wa.me/5511997725517',
-    hoverColor: 'hover:text-whatsapp-green', // WhatsApp green
+    color: 'text-whatsapp-green', // WhatsApp green
   },
 ];
 
@@ -96,7 +96,7 @@ export default function ContactFooter() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.name}
-                  className={`transition-transform hover:scale-110 ${social.hoverColor}`}
+                  className={`transition-transform hover:scale-110 p-2 bg-white rounded-full ${social.color}`}
                 >
                   {social.icon}
                 </Link>
