@@ -6,19 +6,19 @@ const socialLinks = [
     name: 'Instagram',
     icon: <Instagram className="h-7 w-7" />,
     href: 'https://www.instagram.com/sonhosmeupousada/',
-    color: 'text-[#E4405F]', // Instagram pink
+    color: 'text-[#E4405F]',
   },
   {
     name: 'Facebook',
     icon: <Facebook className="h-7 w-7" />,
     href: 'https://www.facebook.com/pousadasonhosmeu/',
-    color: 'text-[#1877F2]', // Facebook blue
+    color: 'text-[#1877F2]',
   },
   {
     name: 'WhatsApp',
     icon: <MessageSquare className="h-7 w-7" />,
     href: 'https://wa.me/5511997725517',
-    color: 'text-whatsapp-green', // WhatsApp green
+    color: 'text-whatsapp-green',
   },
 ];
 
@@ -88,7 +88,7 @@ export default function ContactFooter() {
             </ul>
             
             <h4 className="font-headline text-2xl font-bold mb-4">Redes Sociais</h4>
-            <div className="flex space-x-6">
+            <div className="flex space-x-4">
               {socialLinks.map((social) => (
                 <Link
                   key={social.name}
