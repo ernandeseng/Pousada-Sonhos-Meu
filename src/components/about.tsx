@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { imageMap } from '@/lib/images';
+import { MapPin, Waves, ShoppingCart, UtensilsCrossed } from 'lucide-react';
 
 const galleryImages = [
   imageMap.get('about-gallery-1'),
@@ -8,29 +9,56 @@ const galleryImages = [
   imageMap.get('about-gallery-4'),
 ].filter(Boolean) as any[];
 
+const features = [
+  {
+    icon: <Waves className="h-8 w-8 text-accent" />,
+    title: 'A 600m da Praia',
+    description: 'Nossa pousada está a uma curta caminhada da tranquila e limpa Praia de Boracéia, ideal para toda a família.',
+  },
+  {
+    icon: <UtensilsCrossed className="h-8 w-8 text-accent" />,
+    title: 'Lazer e Pesca',
+    description: 'A praia oferece locais excelentes para pesca nas encostas e um belíssimo pôr-do-sol.',
+  },
+  {
+    icon: <ShoppingCart className="h-8 w-8 text-accent" />,
+    title: 'Comércio Próximo',
+    description: 'Conte com a conveniência de bares, pizzarias, restaurantes e supermercados a poucos passos.',
+  },
+  {
+    icon: <MapPin className="h-8 w-8 text-accent" />,
+    title: 'Localização Estratégica',
+    description: 'Estamos localizados a apenas 1km do famoso Condomínio Morada da Praia.',
+  }
+];
+
 export default function About() {
   return (
     <section id="pousada" className="py-16 md:py-24 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="prose prose-lg max-w-none text-muted-foreground">
-            <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-6">
-              Conheça a Pousada Sonhos Meu
-            </h2>
-            <p>
-              Localizada a 600m da praia de Boracéia, em Bertioga-SP, a Sonhos Meu Pousada possui todas as condições para que você e sua família tenham um período de lazer e hospedagem muito agradável. Um ótimo lugar para descobrir a tranquilidade junto à natureza.
-            </p>
-            <p>
-              A Praia de Boracéia localiza-se em Bertioga, na divisa com o município de São Sebastião, com uma extensão de 4,7 km. Mar limpo e calmo, com águas claras e grande faixa de areia são ideais para caminhadas, passeios de bicicleta e para as crianças construírem seus castelos de areia. Nas suas encostas, sobre as pedras, um excelente lugar para a pesca e para ver o pôr-do-sol.
-            </p>
-            <p>
-              O local conta com uma infraestrutura com bares, pizzarias, restaurantes, farmácia, Supermercado, etc.
-            </p>
-            <p className="font-semibold text-foreground">
-              📍 Estamos a 1km do Condomínio Morada da Praia.
-            </p>
+          <div className="order-2 md:order-1">
+             <div className="text-center md:text-left mb-12">
+                <h2 className="font-headline text-3xl md:text-4xl font-bold text-foreground mb-4">
+                Um Refúgio de Paz em Bertioga
+                </h2>
+                <p className="text-lg text-muted-foreground max-w-xl mx-auto md:mx-0">
+                Descubra a tranquilidade e a natureza na Pousada Sonhos Meu, o local perfeito para criar memórias inesquecíveis com sua família.
+                </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+              {features.map((feature) => (
+                <div key={feature.title} className="flex flex-col items-center text-center md:flex-row md:text-left md:items-start gap-4">
+                  <div className="flex-shrink-0">{feature.icon}</div>
+                  <div>
+                    <h3 className="text-lg font-bold font-headline text-foreground">{feature.title}</h3>
+                    <p className="text-sm text-muted-foreground">{feature.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
-          <div className="grid grid-cols-2 gap-4">
+          <div className="order-1 md:order-2 grid grid-cols-2 gap-4">
             {galleryImages.map((img, index) => (
               <div key={index} className="overflow-hidden rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300">
                 <Image
