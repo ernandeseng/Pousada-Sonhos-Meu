@@ -6,7 +6,6 @@ import Accommodations from '@/components/accommodations';
 import Tariffs from '@/components/tariffs';
 import ContactFooter from '@/components/contact-footer';
 import Copyright from '@/components/copyright';
-import WhatsAppFAB from '@/components/whatsapp-fab';
 
 export default function Home() {
   return (
@@ -21,7 +20,6 @@ export default function Home() {
         <ContactFooter />
       </main>
       <Copyright />
-      <WhatsAppFAB />
     </div>
   );
 }
